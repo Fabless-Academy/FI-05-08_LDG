@@ -14,10 +14,10 @@
 
 ## 🛠️ Skill
 - **Languages :**
-  <img src="https://img.shields.io/badge/C%2-3776AB?style=flat-square&logo=c&logoColor=white">
+  <img src="https://img.shields.io/badge/C-3776AB?style=flat-square&logo=c&logoColor=white">
   <img src="https://img.shields.io/badge/Python-00599C?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Tcl-002855?style=flat-square&logo=gnubash&logoColor=white">
-  <img src="https://img.shields.io/badge/Verilog-001F3F?style=flat-square&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/Verilog-001F3F?style=flat-square&logoColor=white">
   
 - **EDA & Circuit Tools :**
   <img src="https://img.shields.io/badge/Cadence%20Innovus-8B1E2B?style=flat-square&logoColor=white">
