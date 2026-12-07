@@ -57,7 +57,7 @@
 
 ### ETRI 반도체 설계 교육 - Auto P&R 과정
 - **기간 :** 2026.06 ~ 2026.08
-- **사용 툴 :** Cadence Innovus
+- **사용 툴 :** Cadence Innovus / Tcl
 - **내용 :** TSMC 130nm / GF 40nm / SAED 14nm 다중 공정 SoC P&R 및 계층적(Cluster/Top) 설계 수행
 - **성과 :** Manual Latency 적용 및 Interactive ECO를 통한 **WNS/TNS 0.00ns** 달성, Power Plan 보강으로 **IR-Drop 약 40% 개선**\
             , 14nm SNPU 프로젝트의 Top Design **면적 19.89% · 전력 2.74% 절감**
@@ -107,7 +107,7 @@
 - **성과 :** 전압이득 **60.26dB**, 대역폭 **19.54kHz** 달성 (목표 스펙 대비 오차 2.3% 이내)
 
 
-## 📜 자격증
+## 📜 어학 및 자격증
 - OPIc IH (Intermediate High)
   - 취득일 : 2026.05.07
  
