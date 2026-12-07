@@ -45,7 +45,7 @@
   - **주관 / 기간:** 한국외국어대학교 교육혁신원 | 2024.12 ~ 2025.02
   - **활동 내용:**
     - **아날로그 회로 설계:** Folded Cascode, CMFB, Class A/B Amp 구조를 결합한 **3단 Fully-Differential Op-Amp** 설계 (Tr W/L 사이징을 통한 Input Bias 스펙 충족 및 저항비 조절로 목표 Gain 달성)
-    - **시스템 검증 및 레이아웃:** 설계한 Op-Amp를 Switch 및 Comparator 회로와 연동해 목표 출력 파형을 검증하고, SR Latch·Comparator 등의 **Full Custom Layout 면적 최적화** 수행
+    - **시스템 검증 및 레이아웃:** 설계한 Op-Amp를 Switch 및 Comparator 회로와 연동해 목표 출력 파형을 검증하고, Comparator의 설계면적 **17.2% 감소시키는 최적화** 수행
 
 
 ## 💻 경험 / 교육
