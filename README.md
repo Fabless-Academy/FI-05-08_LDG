@@ -74,18 +74,24 @@
 
 
 ## 📂 프로젝트
-
-### [UHF RFID 신호 기반 거리 추정 및 측위 프로젝트](https://github.com/LDG-eng/uhf-rfid-distance-estimation)
-- 기간 :
-- Tool : 
-
+### [UHF RFID 신호 기반 거리 추정 및 측위 프로젝트 (학부 졸업논문)](https://github.com/LDG-eng/uhf-rfid-distance-estimation)
+- **기간 :** 2025.03 ~ 2025.11
+- **Tool / Env :** Arduino, C, Python (R200 UHF RFID Reader, 5dBi Antenna)
+- **내용 :** 0.1~2.0m 실내 환경의 RSSI 신호 노이즈 특성을 분석하고, Python 시뮬레이션 검증을 거쳐 Arduino C 기반 복합 필터링 알고리즘을 구현
+- **성과 :** 기존 대비 **RMSE 8.2% 감소**, 0.1m 이내 거리 추정 정확도 **5.2%p 향상**, 1.6m 구간 정확도 **0% → 65% 이상** 개선
 
 ### [Verilog HDL 기반 다기능 디지털 시계 설계 프로젝트](https://github.com/LDG-eng/Verilog-Digital-Clock-with-Stopwatch-Alarm/blob/main/index.md)
-- 기간 : 
-- Tool :
+- **기간 :** 2025.05 ~ 2025.06
+- **Tool / Env :** Verilog HDL, ModelSim, Xilinx Vivado (ZCU104)
+- **내용 :** Clock Generator, ms 단위 Stopwatch, 1분 Alarm 모듈을 분리한 계층형 RTL 아키텍처 설계 및 Vivado 합성 검증
+- **성과 :** Testbench 파형 역추적으로 모드 전환 시 발생하던 Random State 및 Reset/Enable 타이밍 오류를 해결하고 동기식 초기화 로직으로 안정성 확보
 
-### 다단 AMP 증폭기 설계 프로젝트
-- 기간 :
+### BJT 기반 다단 증폭기(AMP) 설계 프로젝트
+- **기간 :** 2025.05 ~ 2025.06
+- **Tool / Env :** Multisim
+- **내용 :** 3단 BJT 증폭기 구조 설계 및 출력단 로딩 효과 방지를 위한 Emitter Follower 적용 및 바이어스 최적화
+- **성과 :** 전압이득 **60.26dB**, 대역폭 **19.54kHz** 달성 (목표 스펙 대비 오차 2.3% 이내)
+
 
 ## 📜 자격증
 - OPIc IH (Intermediate High)
