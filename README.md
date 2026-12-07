@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 - 🎯 **관심 분야** : RTL & FPGA Design, Physical Design (PI/PD), Embedded Systems (MCU)
-- 🔧 **경험 분야** : Verilog HDL, Circuit Design & Simulation
+- 🔧 **경험 분야** : - Physical Design (Auto P&R / STA), RTL Design (Verilog HDL), Analog Circuit & Layout, Embedded Firmware
 
 ## 🎓 학력
 - **한국외국어대학교 전자물리학과** (본전공)
@@ -24,7 +24,8 @@
   <img src="https://img.shields.io/badge/Tempus-8B1E2B?style=flat-square&logoColor=white">
   <img src="https://img.shields.io/badge/Virtuoso-8B1E2B?style=flat-square&logoColor=white">
   <img src="https://img.shields.io/badge/Synopsys%20ICC2-4B2E68?style=flat-square&logoColor=white">
-  <img src="https://img.shields.io/badge/Multisim-265C4B?style=flat-square&logoColor=white">
+  <img src="https://img.shields.io/badge/Multisim-265C4B?style=flat-square&logoColor=white">\
+  <img src="https://img.shields.io/badge/ModelSim-00599C?style=flat-square&logoColor=white">
   <img src="https://img.shields.io/badge/Xilinx%20Vivado-E01F27?style=flat-square&logo=amd&logoColor=white">
 
 - **Embedded & Dev Environment :**
