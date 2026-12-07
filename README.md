@@ -4,11 +4,13 @@
 - 🎯 **관심 분야** : RTL & FPGA Design, Physical Design (PI/PD), Embedded Systems (MCU)
 - 🔧 **경험 분야** : - Physical Design (Auto P&R / STA), RTL Design (Verilog HDL), Analog Circuit & Layout, Embedded Firmware
 
+
 ## 🎓 학력
 - **한국외국어대학교 전자물리학과** (본전공)
 - **한국외국어대학교 전자공학과** (복수전공)
 - 학점 : 3.72/4.5
 - 2027/2 졸업예정
+
 
 ## 🛠️ Skill
 - **Languages :**
@@ -55,23 +57,34 @@
 
 ### ETRI 반도체 설계 교육 - Auto P&R 과정
 - **기간 :** 2026.06 ~ 2026.08
-- **사용 툴 :** Cadence Innovus, Tempus, Genus
-- **내용 :** Floorplan, Power Plan, CTS, Routing 및 DRC/Antenna 물리 검증 수행, 계층별(Core/Cluster/Top) PPA 트레이드오프 분석
-
-### ETRI 반도체 설계 교육 - P&R 기본 이론
-- **기간 :** 2026.01 ~ 2026.01
-- **사용 툴 :** Synopsys ICC2
-- **내용 :** Synopsys 기반 물리 설계(Physical Implementation) 전체 플로우 실습 및 레이아웃 최적화
+- **사용 툴 :** Cadence Innovus
+- **내용 :** TSMC 130nm / GF 40nm / SAED 14nm 다중 공정 SoC P&R 및 계층적(Cluster/Top) 설계 수행
+- **성과 :** Manual Latency 적용 및 Interactive ECO를 통한 **WNS/TNS 0.00ns** 달성, Power Plan 보강으로 **IR-Drop 약 40% 개선**\
+            , 14nm SNPU 프로젝트의 Top Design **면적 19.89% · 전력 2.74% 절감**
 
 ### ETRI 반도체 설계 교육 - Chip Synthesis & STA 분석
-- **기간 :** 2026.01 ~ 2026.01
-- **사용 툴 :** Cadence Genus, Tempus 
-- **내용 :** RTL 논리 합성(Logic Synthesis), SDC 타이밍 제약조건 설정 및 정적 타이밍 분석(STA)을 통한 Setup/Hold Violation 해결
+- **기간 :** 2026.01
+- **사용 툴 :** Cadence Xcelium, Genus, Tempus / Tcl
+- **내용 :** 45nm RISC-V(`mriscvcore`) 기반 RTL Sim → 논리 합성 → SDC 작성 → Pre-STA → Pre-Timing Sim 전 과정 수행 및 로그 기반 문법, 타이밍 디버깅
 
 ### ETRI Embedded SW 설계 교육
 - **기간 :** 2025.08
-- **사용 환경 :** STM32, C / RTOS 환경
-- **내용 :** 마이크로컨트롤러 아키텍처 이해 및 GPIO, ADC, Timer/Interrupt 기반 임베디드 C 펌웨어 제어 실습
+- **사용 환경 :** STM32, C / FreeRTOS
+- **내용 :** STM32 레지스터 직접 제어, UART 인터럽트 및 Timer 기반 25kHz PWM DC 모터 속도·방향 제어 구현, 로직 분석기 파형 정합성 검증
+
+### ETRI Full Custom Layout 교육
+- **기간 :** 2025.02
+- **사용 툴 :** Cadence Virtuoso
+- **내용 :** SR Latch, Comparator 등 단위 회로 기반 Full Custom Layout 설계, 레이아웃 면적 최적화 및 DRC/LVS 물리 검증 수행
+
+### ETRI 아날로그 회로설계 교육
+- **기간 :** 2025.02
+- **사용 툴 :** Cadence Virtuoso
+- **내용 :** Folded Cascode, CMFB, Class A/B 구조를 적용한 3단 Fully-Differential Op-Amp 설계, 트랜지스터 W/L 스케일링 및 DC/AC/Transient 시뮬레이션 기반 목표 스펙 검증
+
+### 한국반도체아카데미(KSIA) - 반도체 제조공정 및 소부장 기술의 이해
+- **기간 :** 2026.02 *(60시간)*
+- **내용 :** 반도체 제조공정, 소자 특성 및 장비·요소기술 이론 및 실습
 
 
 ## 📂 프로젝트
@@ -100,6 +113,7 @@
  
 - 자동차운전면허 2종 보통
   - 취득일 : 2021.01.05
+
 
 ## 📫 Contact
 - GitHub : <a href="https://github.com/LDG-eng"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/></a>
