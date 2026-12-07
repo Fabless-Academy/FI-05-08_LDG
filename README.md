@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 - 🎯 **관심 분야** : RTL & FPGA Design, Physical Design (PI/PD), Embedded Systems (MCU)
-- 🔧 **경험 분야** : - Physical Design (Auto P&R / STA), RTL Design (Verilog HDL), Analog Circuit & Layout, Embedded Firmware
+- 🔧 **경험 분야** : Physical Design (Auto P&R / STA), RTL Design (Verilog HDL), Analog Circuit & Layout, Embedded Firmware
 
 
 ## 🎓 학력
@@ -40,12 +40,12 @@
   
 
 ## 🥇 수상
-- [**학습공동체 HUFStudy 최우수상**](링크)
+- [**학습공동체 HUFStudy 최우수상**]
   - **주제:** 아날로그 회로설계 및 Full Custom Layout 설계
   - **주관 / 기간:** 한국외국어대학교 교육혁신원 | 2024.12 ~ 2025.02
   - **활동 내용:**
     - **아날로그 회로 설계:** Folded Cascode, CMFB, Class A/B Amp 구조를 결합한 **3단 Fully-Differential Op-Amp** 설계 (Tr W/L 사이징을 통한 Input Bias 스펙 충족 및 저항비 조절로 목표 Gain 달성)
-    - **시스템 검증 및 레이아웃:** 설계한 Op-Amp를 Switch 및 Comparator 회로와 연동해 목표 출력 파형을 검증하고, Comparator의 설계면적 **17.2% 감소시키는 최적화** 수행
+    - **시스템 검증 및 레이아웃:** 설계한 Op-Amp를 Switch 및 Comparator 회로와 연동해 목표 출력 파형을 검증하고, Comparator의 설계면적 **17.2% 축소하는 최적화** 수행
 
 
 ## 💻 경험 / 교육
@@ -59,8 +59,7 @@
 - **기간 :** 2026.06 ~ 2026.08
 - **사용 툴 :** Cadence Innovus / Tcl
 - **내용 :** TSMC 130nm / GF 40nm / SAED 14nm 다중 공정 SoC P&R 및 계층적(Cluster/Top) 설계 수행
-- **성과 :** Manual Latency 적용 및 Interactive ECO를 통한 **WNS/TNS 0.00ns** 달성, Power Plan 보강으로 **IR-Drop 약 40% 개선**\
-            , 14nm SNPU 프로젝트의 Top Design **면적 19.89% · 전력 2.74% 절감**
+- **성과 :** Manual Latency 적용 및 Interactive ECO를 통한 **WNS/TNS 0.00ns** 달성, Power Plan 보강으로 **IR-Drop 약 40% 개선**, 14nm SNPU 프로젝트의 Top Design **면적 19.89% · 전력 2.74% 절감**
 
 ### ETRI 반도체 설계 교육 - Chip Synthesis & STA 분석
 - **기간 :** 2026.01
@@ -116,6 +115,6 @@
 
 
 ## 📫 Contact
-- GitHub : <a href="https://github.com/LDG-eng"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/></a>
+- GitHub : <a href="https://github.com/LDG-eng"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
 - Phone : 010-2935-6953
 - E-mail : 4g0308@naver.com
