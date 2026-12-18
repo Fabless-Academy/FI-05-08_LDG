@@ -53,7 +53,7 @@
 ### 한국팹리스산업협회(KFIA) 팹리스 점프업 일경험 프로그램
 - **기간 :** 2026.11 ~ 진행 중
 - **내용 :** 넥스트칩(Nextchip) 및 텔레칩스(Telechips) 상용 개발 보드 기반 시스템반도체 응용 및 임베디드 실무 프로젝트 수행
--  **주요 프로젝트 — Telechips(TOPST) 운전자 주의 이탈 대응 시스템**
+- **주요 프로젝트 — Telechips(TOPST) 운전자 주의 이탈 대응 시스템**
   - **아키텍처 :** AI-G(`TCC7500` NPU) · D3-G(Ubuntu, `IPC_Library`) · VCP-G(FreeRTOS `Zonal-VCP`) 3보드 Zonal 구조 연동
   - **핵심 구현 :** `yolov8n-pose_cut_quantized.enlight` INT8 모델 기반 Head Pose 추론(**~30 FPS, CPU 3%, MEM 38%**) 및 이탈 시간별 **5단계 안전 제어(`Level 0~4`: 감속·부저·비상등·비상정지, 래치·수동 복귀)** 설계
   - **문제 해결 :** D3-G SocketCAN 미지원 환경을 `/dev/tcc_ipc_micom` + `IPC_Library`로 우회 연동하고, JSON 파싱 오류 및 INT8 양자화 붕괴·NPU DMA 타임아웃 이슈를 검증해 1-stage 모델로 안정화
