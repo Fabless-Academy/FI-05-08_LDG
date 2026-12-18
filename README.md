@@ -54,12 +54,12 @@
 - **기간 :** 2026.11 ~ 2026.12
 - **내용 :** 넥스트칩(Nextchip) 및 텔레칩스(Telechips) 상용 개발 보드 기반 시스템반도체 응용 및 임베디드 실무 프로젝트 수행
 - **주요 프로젝트 — Telechips(TOPST) 운전자 주의 이탈 대응 시스템**
-  - **아키텍처 :** AI-G(`TCC7500` NPU) · D3-G(Ubuntu, `IPC_Library`) · VCP-G(FreeRTOS `Zonal-VCP`) 3보드 Zonal 구조 연동
-  - **핵심 구현 :** `yolov8n-pose_cut_quantized.enlight` INT8 모델 기반 Head Pose 추론(**~30 FPS, CPU 3%, MEM 38%**) 및 이탈 시간별 **5단계 안전 제어(`Level 0~4`: 감속·부저·비상등·비상정지, 래치·수동 복귀)** 설계
+  - **아키텍처 :** AI-G(`TCC` NPU) · D3-G(Ubuntu, `IPC_Library`) · VCP-G(FreeRTOS `Zonal-VCP`) 3보드 Zonal 구조 연동
+  - **핵심 구현 :** `yolov8n-pose_cut_quantized.enlight` INT8 모델 기반 Head Pose 추론(**~30 FPS**) 및 이탈 시간별 **5단계 안전 제어(`Level 0~4`: 감속·부저·비상등·비상정지, 래치·수동 복귀)** 설계
   - **문제 해결 :** D3-G SocketCAN 미지원 환경을 `/dev/tcc_ipc_micom` + `IPC_Library`로 우회 연동하고, JSON 파싱 오류 및 INT8 양자화 붕괴·NPU DMA 타임아웃 이슈를 검증해 1-stage 모델로 안정화
 - **주요 프로젝트 — Nextchip(APACHE6) 4면 카메라 보정 및 위험 감지 기반 안전 제어 시스템**
   - **아키텍처 :** `APACHE6 보드` · `S5K3B6` 4채널 어안렌즈 센서 기반 Wayland 실시간 좌/우 분할 화면(360° AVM + 단일 채널 LDC 뷰) 구조 연동
-  - **핵심 구현 :** 9×7(30mm) 체커보드 기반 캘리브레이션(`K`, `D`, `rvec`/`tvec`, 호모그래피, `.npz`/`.ini`) 및 어안렌즈 왜곡 보정(LDC)·3D 투영 구현, `T`/`0~3` 키 시점·채널 전환 UI와 **위험 객체 감지 빨간색 경고 영역 시각화·카메라 가림 판별 안전 제어 인터록** 통합
+  - **핵심 구현 :** 9×7(30mm) 체커보드 기반 캘리브레이션(`K`, `D`, `rvec`/`tvec`,`.ini`) 및 어안렌즈 왜곡 보정(LDC)·3D 투영 구현, `T`/`0~3` 키 시점·채널 전환 UI와 **위험 객체 감지 빨간색 경고 영역 시각화·카메라 가림 판별 안전 제어 인터록** 통합
   - **문제 해결 :** 4면 영상 결합 시 **차량 사각형 꼭짓점(대각선 모서리) 영역의 왜곡·음영과 중앙 차량 이미지 정렬 오차**를 좌표·파라미터 재조정으로 보완하고, 타겟 보드 BusyBox 환경의 압축 해제·공유 라이브러리 경로 이슈를 해결해 최종 런타임 안정화
 - **결과물 :** [Telechips](https://github.com/LDG-eng/Fabless-Academy-Telechips-Project/tree/main) | [Nextchip](https://github.com/Fabless-Academy/FI-05-T02-Project)
 
