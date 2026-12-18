@@ -53,7 +53,7 @@
 ### 한국팹리스산업협회(KFIA) 팹리스 점프업 일경험 프로그램
 - **기간 :** 2026.11 ~ 진행 중
 - **내용 :** 넥스트칩(Nextchip) 및 텔레칩스(Telechips) 상용 개발 보드 기반 시스템반도체 응용 및 임베디드 실무 프로젝트 수행
-- **결과물 :** [Telechips](링크) | [Nextchip](링크)
+- **결과물 :** [Telechips](https://github.com/Fabless-Academy/FI-05-08_LDG-TC-PROJECT-CORE) | [Nextchip](링크)
 
 ### ETRI 반도체 설계 교육 - Auto P&R 과정
 - **기간 :** 2026.06 ~ 2026.08
