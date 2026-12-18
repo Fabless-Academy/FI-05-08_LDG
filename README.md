@@ -116,5 +116,4 @@
 
 ## 📫 Contact
 - GitHub : <a href="https://github.com/LDG-eng"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-- Phone : 010-2935-6953
 - E-mail : 4g0308@naver.com
